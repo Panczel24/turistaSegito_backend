@@ -12,7 +12,7 @@ export class PoisService {
   }
 
   findAll() {
-    return `This action returns all pois`;
+    return this.db.poi.findMany();
   }
 
   findOne(id: number) {

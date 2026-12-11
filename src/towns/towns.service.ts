@@ -13,7 +13,7 @@ export class TownsService {
   }
 
   findAll() {
-    return `This action returns all towns`;
+    return this.db.town.findMany();
   }
 
   findOne(id: number) {

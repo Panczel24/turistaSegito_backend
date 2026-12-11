@@ -12,7 +12,7 @@ export class PoitypesService {
   }
 
   findAll() {
-    return `This action returns all poitypes`;
+    return this.db.poiType.findMany();
   }
 
   findOne(id: number) {

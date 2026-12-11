@@ -1,9 +1,9 @@
-import {  IsInt, IsNumber, IsString, Max, Min } from "class-validator";
+import {  IsInt, IsNumber, IsString, Max, Min, MinLength } from "class-validator";
 import { PoiType } from "../../generated/prisma/client.js";
 
 export class CreatePoisDto {
     @IsString()
-    @Min(3)
+    @MinLength(3)
     name: string;
 
     @IsNumber()
@@ -20,9 +20,9 @@ export class CreatePoisDto {
     @Min(1)
     townId: number;
 
-    @IsInt()
-    @Min(1)
-    typeId: number;
+    // @IsInt()
+    // @Min(1)
+    // typeId: number;
 
     @IsInt()
     poiTypeId: number
